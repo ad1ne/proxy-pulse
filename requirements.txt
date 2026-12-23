@@ -1,0 +1,5 @@
+aiohttp==3.14.5
+aiohttp-socks==0.12.0
+python-socks==3.2.2
+rich==15.0.0
+typer==0.29.5

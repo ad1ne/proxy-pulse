@@ -1,0 +1,10 @@
+# Example proxy list for proxy-pulse.
+# Copy to proxies.txt and replace with servers you are allowed to use.
+
+http://127.0.0.1:8080
+https://10.0.0.12:8443
+socks5://user:pass@192.168.1.20:1080
+socks4://10.0.0.8:1080
+user:secret@203.0.113.10:3128
+198.51.100.24:8080
+http://alice:password@203.0.113.45:8000

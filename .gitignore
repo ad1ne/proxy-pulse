@@ -1,0 +1,31 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local config
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.exe
+
+# User proxy lists and check output
+proxies.txt
+alive.txt
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
